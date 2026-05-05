@@ -43,3 +43,20 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Keep this repository Dart-focused
+/android/
+/ios/
+/linux/
+/macos/
+/windows/
+/web/
+/backend/
+/functions/
+
+# Non-Dart project files
+*.js
+*.ts
+package.json
+package-lock.json
+node_modules/
